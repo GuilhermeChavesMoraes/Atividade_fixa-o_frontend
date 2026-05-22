@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todas as Atividades de Fixação (01 a 10)</title>
+</head>
+<body>
+
+    <h1>Painel de Exercícios Completo (01 a 10)</h1>
+
+    <section>
+        <h2>01 | Selecionar e alterar parágrafos</h2>
+        <p class="atv1">Primeiro parágrafo do texto.</p>
+        <p class="atv1">Segundo parágrafo do texto.</p>
+        <p class="atv1">Terceiro parágrafo do texto.</p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>02 | Botão "Que horas são?"</h2>
+        <button id="btn-hora">Que horas são?</button>
+        <p id="resultado-hora" style="font-weight: bold;"></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>03 | Input em tempo real</h2>
+        <input type="text" id="campo-texto" placeholder="Digite algo...">
+        <p id="resultado"></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>04 | Arrow function saudar(nome)</h2>
+        <p id="teste-1"></p>
+        <p id="teste-2"></p>
+        <p id="teste-3"></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>05 | Lista de frutas em CSV</h2>
+        <p id="saida"></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>06 | Mini calculadora de 4 operações</h2>
+        <input type="number" id="num1" placeholder="Número 1">
+        <input type="number" id="num2" placeholder="Número 2">
+        <br><br>
+        <button id="btn-somar">Somar (+)</button>
+        <button id="btn-subtrair">Subtrair (-)</button>
+        <button id="btn-multiplicar">Multiplicar (*)</button>
+        <button id="btn-dividir">Dividir (/)</button>
+        <p id="resultado-calc">Resultado: </p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>07 | Validação de campos vazios</h2>
+        <input type="number" id="val1" placeholder="Valor 1">
+        <input type="number" id="val2" placeholder="Valor 2">
+        <button id="btn-calcular-validacao">Calcular Soma</button>
+        <p id="resultado-validacao"></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>08 | Arrow function: maior número</h2>
+        <p><small>*Os 5 pares de teste foram impressos e validados no Console (F12).</small></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>09 | Formulário com preventDefault</h2>
+        <form id="meu-formulario">
+            <input type="text" id="form-nome" placeholder="Nome" required>
+            <input type="email" id="form-email" placeholder="E-mail" required>
+            <button type="submit">Enviar Formulário</button>
+        </form>
+        <p><small>*O envio impedirá o reload e mostrará o objeto {nome, email} no Console (F12).</small></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>10 | Calculadora de Horas e Cursos</h2>
+        <label>Horas Semanais por Curso:</label><br>
+        <input type="number" id="calc-horas" placeholder="Ex: 10"><br><br>
+        
+        <label>Valor da Hora (R$):</label><br>
+        <input type="number" id="calc-valor" placeholder="Ex: 50"><br><br>
+        
+        <label>Número de Cursos:</label><br>
+        <input type="number" id="calc-cursos" placeholder="Ex: 2"><br><br>
+        
+        <button id="btn-calcular-tudo">Calcular Total</button>
+        <p id="resultado-final-10"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
